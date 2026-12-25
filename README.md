@@ -1,5 +1,7 @@
 # Line projections do not determine complete mixability
 
+Zenodo: [doi:10.5281/zenodo.24432309](https://doi.org/10.5281/zenodo.24432309) (all versions).
+
 Yitzchak Shmalo
 
 A distribution F on R^d is n-completely mixable if there are n random vectors with law F whose sum is almost surely
