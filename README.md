@@ -14,7 +14,7 @@ compact sets of small box dimension.
 
 ## Contents
 
-- `main.tex`, `main.pdf`: the paper.
+- `main.tex`, [`main.pdf`](main.pdf): the paper.
 - `code/check_constants.py`: recomputes the constants of Propositions 2.2 and 2.3 in exact rational arithmetic and
   checks Lemma 3.2 and the inequality nu <= p of Section 3 numerically on a grid. Needs Python 3 with numpy and scipy.
   Run `python code/check_constants.py`; its output is in `code/check_constants.out`.
